@@ -36,6 +36,12 @@ impl From<()> for Error {
     }
 }
 
+impl From<heapless::CapacityError> for Error {
+    fn from(_: heapless::CapacityError) -> Error {
+        Error::BufferFull
+    }
+}
+
 impl From<u8> for Error {
     fn from(_: u8) -> Error {
         Error::BufferFull

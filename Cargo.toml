@@ -1,14 +1,15 @@
 [package]
-authors = ["Jorge Aparicio <jorge@japaric.io>",
-           "Ryan Summers <ryan.summers@vertigo-designs.com>",
-           "Robert Jördens <rj@quartiq.de>",
-           "Mathias Koch <mk@factbird.com>"
+authors = [
+    "Jorge Aparicio <jorge@japaric.io>",
+    "Ryan Summers <ryan.summers@vertigo-designs.com>",
+    "Robert Jördens <rj@quartiq.de>",
+    "Mathias Koch <mk@factbird.com>",
 ]
 categories = ["no-std"]
 description = "serde-json for no_std programs"
 documentation = "https://docs.rs/serde-json-core"
 edition = "2018"
-rust-version = "1.65.0"  # keep in sync with ci, src/lib.rs, and README
+rust-version = "1.65.0" # keep in sync with ci, src/lib.rs, and README
 keywords = ["serde", "json"]
 license = "MIT OR Apache-2.0"
 name = "serde-json-core"
@@ -20,7 +21,7 @@ version = "0.6.0"
 ryu = "1.0.5"
 
 [dependencies.heapless]
-version = "0.8"
+version = "0.9"
 features = ["serde"]
 optional = true
 
@@ -30,7 +31,7 @@ features = ["derive"]
 version = "1.0.100"
 
 [dependencies.defmt]
-version = "0.3"
+version = "1.0.1"
 optional = true
 
 [dev-dependencies]
@@ -40,4 +41,4 @@ serde_derive = "1.0.100"
 default = ["heapless"]
 custom-error-messages = ["heapless"]
 std = ["serde/std"]
-defmt = ["dep:defmt", "heapless?/defmt-03"]
+defmt = ["dep:defmt", "heapless?/defmt"]
